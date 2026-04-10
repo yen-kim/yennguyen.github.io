@@ -1,0 +1,198 @@
+[
+  {
+    "objectID": "software_dev.html",
+    "href": "software_dev.html",
+    "title": "Software Development",
+    "section": "",
+    "text": "To enhance reproducibility, scalability, and automation in my research, I have developed a suite of R packages designed to bridge the gap between raw laboratory data and biological discovery.\n\n\nomics4drug\nAn R toolkit for Mass Spectrometry-based Proteomics & Phosphoproteomics.\nomics4drug facilitates the end-to-end analysis of high-dimensional phosphoproteomics and proteomics data. It provides a robust framework for quality control, normalization, and pathway enrichment, with a specialized focus on kinase activity inference and drug-target prediction.\n\nKey Features: Automated QC reports, Kinase-Substrate enrichment, and integration with drug-response databases.\nCitation: Yen Nguyen, Le-Huynh, T.-L. (2025).\nDocumentation: View Site \n\n\n\n\neasyplate\nStreamlining Acoustic Liquid Handling Workflows.\nDeveloped to solve the manual bottleneck in high-throughput drug screening, easyplate automates the mapping and preparation of source and destination plates for Echo 550 and 525 Acoustic Dispensers. It ensures error-free plate design for complex drug-combination screens.\n\nKey Features: Automatic pick-list generation, randomized plate mapping, and volume normalization.\nStatus: Yen Nguyen, Le-Huynh, T.-L. (2026). (In submission).\n\n\n\n\ncellviability\nNon-linear Regression & Synergy Analysis.\ncellviability is a specialized tool for processing large-scale drug screening data. It automates 4-parameter log-logistic model fitting (\\(IC_{50}\\) calculation) and provides high-quality visualizations for synergistic effects in multi-drug combination therapies.\n\nKey Features: Batch \\(IC_{50}\\) processing, non-linear regression plotting, and synergy scoring (Loewe/Bliss/HSA/ZIP models).\nStatus: Yen Nguyen, Le-Huynh, T.-L. (2026). (In submission).\n\n\n\n\nInstallation\nInstall packages\ndevtools::install_github(\"yen-kim/omics4drug\")"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "gallery.html",
+    "href": "gallery.html",
+    "title": "Data Visualization Gallery",
+    "section": "",
+    "text": "Below are selected examples of my work using R and various Bioconductor packages to visualize and interpret high-dimensional biological datasets.\n\n\n\n\n\n\n\nChord Diagram: Visualizing the functional connectivity between activated kinases (bottom) and their targeted substrates (top) using omics4drug. This network reveals central signaling hubs in resistant AML cells.\n\n\n\n\n\n\n\n\nVolcano Plot: Identification of significant differential phosphosites. The x-axis represents the log2 fold change, while the y-axis shows statistical significance (-log10 p-value). Highlighted points indicate potential therapeutic targets.\n\n\n\n\n\n\n\n\n\n\nHierarchy Clustering Heatmap: A detailed view of the top 100 most variable phosphosites across pre-clinical AML samples treated with different small-molecule inhibitors. This clustering reveals distinct molecular signatures that correlate with clinical treatment response.\n\n\n\n\n\n\n\n\nSingle-Agent Potency: \\(IC_{50}\\) curves generated via the cellviability package. Using four-parameter log-logistic regression to quantify drug sensitivity across different cell lines.\n\n\n\n\n\n\n\n\n\n\nMulti-Drug Regression: Comparative non-linear regression curves for combination therapies. This visualization tracks how the addition of a secondary inhibitor shifts the dose-response profile.\n\n\n\n\n\n\n\n\nHSA Scores: Heatmap visualization of drug interaction landscapes. Calculated using cellviability, this plot identifies specific concentration ratios where drugs act synergistically rather than additively."
+  },
+  {
+    "objectID": "gallery.html#molecular-signaling-omics",
+    "href": "gallery.html#molecular-signaling-omics",
+    "title": "Data Visualization Gallery",
+    "section": "",
+    "text": "Below are selected examples of my work using R and various Bioconductor packages to visualize and interpret high-dimensional biological datasets.\n\n\n\n\n\n\n\nChord Diagram: Visualizing the functional connectivity between activated kinases (bottom) and their targeted substrates (top) using omics4drug. This network reveals central signaling hubs in resistant AML cells.\n\n\n\n\n\n\n\n\nVolcano Plot: Identification of significant differential phosphosites. The x-axis represents the log2 fold change, while the y-axis shows statistical significance (-log10 p-value). Highlighted points indicate potential therapeutic targets.\n\n\n\n\n\n\n\n\n\n\nHierarchy Clustering Heatmap: A detailed view of the top 100 most variable phosphosites across pre-clinical AML samples treated with different small-molecule inhibitors. This clustering reveals distinct molecular signatures that correlate with clinical treatment response.\n\n\n\n\n\n\n\n\nSingle-Agent Potency: \\(IC_{50}\\) curves generated via the cellviability package. Using four-parameter log-logistic regression to quantify drug sensitivity across different cell lines.\n\n\n\n\n\n\n\n\n\n\nMulti-Drug Regression: Comparative non-linear regression curves for combination therapies. This visualization tracks how the addition of a secondary inhibitor shifts the dose-response profile.\n\n\n\n\n\n\n\n\nHSA Scores: Heatmap visualization of drug interaction landscapes. Calculated using cellviability, this plot identifies specific concentration ratios where drugs act synergistically rather than additively."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Research Projects",
+    "section": "",
+    "text": "My research journey over the past 9 years has been defined by bridging the gap between bench-side molecular biology and computational data science. Below are the six core areas of my work."
+  },
+  {
+    "objectID": "projects.html#technical-skill-summary",
+    "href": "projects.html#technical-skill-summary",
+    "title": "Research Projects",
+    "section": "Technical Skill Summary",
+    "text": "Technical Skill Summary\n\n\n\n\n\n\n\n\n\nCategory\nSkills & Expertises\nTools & Frameworks\n\n\n\n\nSoftware Dev\nR Package Development (S3/S4), Automation\neasyplate, cellviability, omics4drug\n\n\nHTS\nRobotic Liquid Handling, 384-well Design\nEcho 550 and 525 Acoustic Dispenser, MultiFlo FX\n\n\nOmics Analysis\nPhospho-proteomics, Proteomics, Lipidomics, Transcriptomics, Metabolomics\nlimma, clusterProfiler, Tidyverse, drc, PhosR, ggplot2, ggprism, pubr, purrr\n\n\nWet Lab\nMouse Models, ADC, Flow Cytometry, CRISPR/Cas 9\nMx1Cre Knockouts, Seahorse XF, cell culture, Western Blot"
+  },
+  {
+    "objectID": "tutorial_4pl.html",
+    "href": "tutorial_4pl.html",
+    "title": "Fitting 4PL Models for Cell Survival",
+    "section": "",
+    "text": "In high-throughput drug screening, the goal is often to quantify the effectiveness of a compound. While linear models are simpler, biological systems rarely behave linearly. Today, we’ll explore the Four-Parameter Log-Logistic (4PL) model using the drc (Dose-Response Analysis) package in R."
+  },
+  {
+    "objectID": "tutorial_4pl.html#introduction",
+    "href": "tutorial_4pl.html#introduction",
+    "title": "Fitting 4PL Models for Cell Survival",
+    "section": "",
+    "text": "In high-throughput drug screening, the goal is often to quantify the effectiveness of a compound. While linear models are simpler, biological systems rarely behave linearly. Today, we’ll explore the Four-Parameter Log-Logistic (4PL) model using the drc (Dose-Response Analysis) package in R."
+  },
+  {
+    "objectID": "tutorial_4pl.html#why-4pl",
+    "href": "tutorial_4pl.html#why-4pl",
+    "title": "Fitting 4PL Models for Cell Survival",
+    "section": "2. Why 4PL?",
+    "text": "2. Why 4PL?\nThe 4PL model is the “gold standard” for sigmoidal dose-response curves. It accounts for the fact that at very low doses, there is no effect, and at very high doses, the effect reaches a plateau.\nThe model is defined by the following equation:\n\\[f(x, (b, c, d, e)) = c + \\frac{d-c}{1+\\exp(b(\\log(x)-\\log(e)))}\\]\nParameter Breakdown:\n\n\\(b\\) (Hill Slope): The steepness of the curve. A steeper slope indicates a narrow range of dose efficacy.\n\\(c\\) (Lower Limit): The minimum survival observed at infinite dose.\n\\(d\\) (Upper Limit): The maximum survival (usually normalized to 1.0 or 100%).\n\\(e\\) (Relative \\(IC_{50}\\)): The dose at the inflection point, representing 50% of the relative maximal effect."
+  },
+  {
+    "objectID": "tutorial_4pl.html#implementation-in-r",
+    "href": "tutorial_4pl.html#implementation-in-r",
+    "title": "Fitting 4PL Models for Cell Survival",
+    "section": "3. Implementation in R",
+    "text": "3. Implementation in R\nFirst, let’s load the necessary libraries and simulate some typical cell survival data.\nlibrary(drc) \nlibrary(tidyverse)\n\n# Simulated data: Dose (uM) vs Survival Fraction\n\ndf &lt;- data.frame(concentration = c(0, 0.01, 0.1, 1, 10, 100), \n                 viability = c(1.0, 0.98, 0.85, 0.45, 0.12, 0.05)\n                 )\nFitting the model\nWe use the drm() function from the drc package. We specify LL.4() to indicate the 4-parameter logistic function.\n# Fit the model\nmodel &lt;- drm(viability ~ concentration, data = df, fct = LL.4())\n\n# View the model\nsummary(model)\n\n\n\n\n\n\nNote\n\n\n\nProgramming Note The model object created here is an S3 object. When you call summary(model), R uses S3 method dispatch to find the specific summary function designed for drc objects.\n\n\nExtracting the \\(IC_{50}\\)\nThe most critical value for translational research is the \\(IC_{50}\\). With drc, we calculate this using the ED() (Effective Dose) function:\n# Calculate IC50 with delta-method confidence intervals\nic50_values &lt;- ED(model, 50, interval = \"delta\")\nprint(ic50_values)"
+  },
+  {
+    "objectID": "tutorial_4pl.html#conclusion",
+    "href": "tutorial_4pl.html#conclusion",
+    "title": "Fitting 4PL Models for Cell Survival",
+    "section": "4. Conclusion",
+    "text": "4. Conclusion\nThe 4PL model provides a robust mathematical framework for understanding drug potency. By using drm(), we move beyond simple correlations into meaningful pharmacological parameters that can guide clinical translation."
+  },
+  {
+    "objectID": "tutorial_4pl.html#references",
+    "href": "tutorial_4pl.html#references",
+    "title": "Fitting 4PL Models for Cell Survival",
+    "section": "5. References",
+    "text": "5. References\n\nRitz et al. (2015). Dose-Response Analysis Using R. PLOS ONE, 10(12), e0146021. Link to paper\ndrc Package Documentation: Analysis of Dose-Response Curves"
+  },
+  {
+    "objectID": "tutorial_synergy.html",
+    "href": "tutorial_synergy.html",
+    "title": "Calculation and Visualization of Synergistic Scores",
+    "section": "",
+    "text": "In drug discovery, we evaluate drug interactions by comparing the observed response of a combination to the expected response if the drugs were simply “additive.”\n\nSynergy: The combination effect is significantly greater than the predicted additive effect (\\(E_{obs} &gt; E_{exp}\\)).\nAntagonism: The combination effect is significantly less than the predicted additive effect (\\(E_{obs} &lt; E_{exp}\\)).\nAdditivity: The drugs act independently; the effect is exactly as predicted (\\(E_{obs} \\approx E_{exp}\\))."
+  },
+  {
+    "objectID": "tutorial_synergy.html#brief-definitions",
+    "href": "tutorial_synergy.html#brief-definitions",
+    "title": "Calculation and Visualization of Synergistic Scores",
+    "section": "",
+    "text": "In drug discovery, we evaluate drug interactions by comparing the observed response of a combination to the expected response if the drugs were simply “additive.”\n\nSynergy: The combination effect is significantly greater than the predicted additive effect (\\(E_{obs} &gt; E_{exp}\\)).\nAntagonism: The combination effect is significantly less than the predicted additive effect (\\(E_{obs} &lt; E_{exp}\\)).\nAdditivity: The drugs act independently; the effect is exactly as predicted (\\(E_{obs} \\approx E_{exp}\\))."
+  },
+  {
+    "objectID": "tutorial_synergy.html#mathematical-models-and-equations",
+    "href": "tutorial_synergy.html#mathematical-models-and-equations",
+    "title": "Calculation and Visualization of Synergistic Scores",
+    "section": "2. Mathematical Models and Equations",
+    "text": "2. Mathematical Models and Equations\nEach model defines the “Expected Effect” (\\(E_{exp}\\)) differently based on biological assumptions.\n\nHighest Single Agent (HSA)\nThe HSA model assumes the expected effect is simply the maximum effect produced by either drug alone at the given concentration.\n\\[E_{HSA} = \\max(y_1, y_2)\\]\nWhere \\(y_1\\) and \\(y_2\\) are the inhibition levels of Drug 1 and Drug 2 as monotherapies.\n\n\nBliss Independence\nThe Bliss model assumes that two drugs act on different, independent targets or pathways. It is based on the probability of independent events.\n\\[E_{Bliss} = y_1 + y_2 - (y_1 \\cdot y_2)\\]\n\n\nLoewe Additivity\nThe Loewe model assumes both drugs act on the same target. It is defined by the Concentration Addition principle. A combination is additive if:\n\\[\\frac{d_1}{D_1} + \\frac{d_2}{D_2} = 1\\]\nWhere: * \\(d_1, d_2\\): Dose of drugs in combination. * \\(D_1, D_2\\): Dose of drugs as monotherapy required to produce the same effect as the combination.\n\n\nZIP (Zero Interaction Potency)\nThe ZIP model captures the change in the potency of the dose-response curves. It calculates the expected response by assuming that the two drugs do not potentiate each other."
+  },
+  {
+    "objectID": "tutorial_synergy.html#implementation-in-r-synergyfinder-plus",
+    "href": "tutorial_synergy.html#implementation-in-r-synergyfinder-plus",
+    "title": "Calculation and Visualization of Synergistic Scores",
+    "section": "3. Implementation in R: SynergyFinder Plus",
+    "text": "3. Implementation in R: SynergyFinder Plus\nThe SynergyFinder Plus package is the most flexible tool for analyzing these models. It allows for the calculation of all four scores simultaneously to provide a consensus view.\n\nlibrary(SynergyFinder)\n\n# Calculate synergy scores using all four models\n\nres &lt;- calculateSynergy(data, \n                        method = c(\"ZIP\", \"Bliss\", \"Loewe\", \"HSA\"), \n                        is.log = TRUE)\n\n# Visualize the synergy landscape for Bliss\n\nplot2D(res, type = \"synergy\", method = \"Bliss\")"
+  },
+  {
+    "objectID": "tutorial_synergy.html#interpretation-of-results",
+    "href": "tutorial_synergy.html#interpretation-of-results",
+    "title": "Calculation and Visualization of Synergistic Scores",
+    "section": "4. Interpretation of Results",
+    "text": "4. Interpretation of Results\nThe Synergy Score represents the percentage of response beyond the expected additive effect.\n\n\n\n\n\n\n\n\nSynergy Score\nInterpretation\nBiological Implication\n\n\n\n\n&gt; 10\nSynergistic\nPotential for dosage reduction and increased efficacy.\n\n\n-10 to 10\nAdditive\nDrugs act independently, no special interaction.\n\n\n&lt; -10\nAntagonistic\nInterference; the combination is less effective than monotherapy."
+  },
+  {
+    "objectID": "tutorial_synergy.html#references",
+    "href": "tutorial_synergy.html#references",
+    "title": "Calculation and Visualization of Synergistic Scores",
+    "section": "5. References",
+    "text": "5. References\nZheng, Shuyu, et al. “SynergyFinder plus: toward better interpretation and annotation of drug combination screening datasets.” Genomics, Proteomics and Bioinformatics 20.3 (2022): 587-596. Link to paper\nYadav, B., et al. (2015). Searching for Drug Synergy in Complex Dose–Response Landscapes Using an Interaction Potency Model. Computational and Structural Biotechnology Journal, 13, 504-513. Link to paper"
+  },
+  {
+    "objectID": "tutorial_open_targets.html",
+    "href": "tutorial_open_targets.html",
+    "title": "Searching for Inhibitor Insights via Open Targets",
+    "section": "",
+    "text": "The Open Targets Platform is a comprehensive resource that integrates genetics, omics, and chemical data to help researchers identify and prioritize drug targets. For anyone working with small molecule inhibitors, it is an essential tool for understanding a drug’s mechanism of action (MoA), target affinity, and clinical trial status."
+  },
+  {
+    "objectID": "tutorial_open_targets.html#introduction-to-open-targets",
+    "href": "tutorial_open_targets.html#introduction-to-open-targets",
+    "title": "Searching for Inhibitor Insights via Open Targets",
+    "section": "",
+    "text": "The Open Targets Platform is a comprehensive resource that integrates genetics, omics, and chemical data to help researchers identify and prioritize drug targets. For anyone working with small molecule inhibitors, it is an essential tool for understanding a drug’s mechanism of action (MoA), target affinity, and clinical trial status."
+  },
+  {
+    "objectID": "tutorial_open_targets.html#step-by-step-approach-to-searching-inhibitors",
+    "href": "tutorial_open_targets.html#step-by-step-approach-to-searching-inhibitors",
+    "title": "Searching for Inhibitor Insights via Open Targets",
+    "section": "2. Step-by-Step Approach to Searching Inhibitors",
+    "text": "2. Step-by-Step Approach to Searching Inhibitors\n\nA. Target Identification\nIf you have a candidate gene (e.g., FLT3 or PRKDC), search by the gene symbol to view: * Target Profile: Basic biology and expression levels across tissues. * Genetic Associations: Evidence linking the target to specific diseases (like AML).\n\n\nB. Compound Profiling\nSearch for a specific inhibitor (e.g., Gilteritinib or Nootkatone) to identify: * Known Targets: Direct protein targets and off-target effects. * Clinical Precedence: Information on whether the drug is in Phase I, II, or III trials, or if it is FDA-approved. * Pharmacokinetics: Data on the drug’s ADME (Absorption, Distribution, Metabolism, and Excretion) properties.\n\n\nC. Drug-Target Evidence\nOpen Targets provides an Association Score that aggregates evidence from: * Literature: Text mining of PubMed. * Pathways: Databases like Reactome and Signor. * Animal Models: Phenotypes observed in knockout or transgenic studies."
+  },
+  {
+    "objectID": "tutorial_open_targets.html#data-integration-in-drug-discovery",
+    "href": "tutorial_open_targets.html#data-integration-in-drug-discovery",
+    "title": "Searching for Inhibitor Insights via Open Targets",
+    "section": "3. Data Integration in Drug Discovery",
+    "text": "3. Data Integration in Drug Discovery\nWhen using inhibitors in high-throughput screening, it is critical to integrate Open Targets data with your own experimental results to: 1. Validate Hits: Ensure that your most potent compounds have a known biological rationale. 2. Predict Toxicity: Identify if a target is highly expressed in healthy tissues (e.g., heart or liver), which may indicate potential side effects. 3. Repurposing: Discover if an inhibitor used for one disease might be effective for another based on shared genetic pathways."
+  },
+  {
+    "objectID": "tutorial_open_targets.html#references-further-learning",
+    "href": "tutorial_open_targets.html#references-further-learning",
+    "title": "Searching for Inhibitor Insights via Open Targets",
+    "section": "4. References & Further Learning",
+    "text": "4. References & Further Learning\nThis tutorial is informed by the methodologies provided by the EMBL-EBI training resources:\n\nEBI Training: Methods and resources for omics studies: Data integration in drug discovery\nOpen Targets Documentation: Platform Documentation and API guide"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Yen Nguyen",
+    "section": "",
+    "text": "I am a Molecular Biologist and Bioinformatician with 9 years of research experience, specializing in the intersection of bench science and computational analysis. For the past three years, I have pivoted deeply into the “omics” landscape, leveraging R to decode complex signaling pathways.\nMy expertise spans the multi-omics spectrum, including genomics, transcriptomics, proteomics, phosphoproteomics, lipidomics and metabolomics. I am particularly passionate about building reproducible pipelines for high-throughput drug screening and molecular data interpretation. On this site, you can explore my publications, my technical blog, and my journey in transforming high-dimensional biological data into therapeutic insights.\nWhen I’m not “in the zone” with a dataframe: I am usually found with a pencil in hand or a spatula in the kitchen. I have a secret ambition to bridge my two worlds: I’m currently manifesting a future where I can use R to render fine-art sketches instead of just heatmaps, or perhaps write a script to fully automate my cooking recipes. Until my stove accepts a reprepro() command, I’ll keep perfecting my “wet-lab” techniques in the kitchen and my “dry-lab” sketches by hand!"
+  },
+  {
+    "objectID": "index.html#bio",
+    "href": "index.html#bio",
+    "title": "Yen Nguyen",
+    "section": "",
+    "text": "I am a Molecular Biologist and Bioinformatician with 9 years of research experience, specializing in the intersection of bench science and computational analysis. For the past three years, I have pivoted deeply into the “omics” landscape, leveraging R to decode complex signaling pathways.\nMy expertise spans the multi-omics spectrum, including genomics, transcriptomics, proteomics, phosphoproteomics, lipidomics and metabolomics. I am particularly passionate about building reproducible pipelines for high-throughput drug screening and molecular data interpretation. On this site, you can explore my publications, my technical blog, and my journey in transforming high-dimensional biological data into therapeutic insights.\nWhen I’m not “in the zone” with a dataframe: I am usually found with a pencil in hand or a spatula in the kitchen. I have a secret ambition to bridge my two worlds: I’m currently manifesting a future where I can use R to render fine-art sketches instead of just heatmaps, or perhaps write a script to fully automate my cooking recipes. Until my stove accepts a reprepro() command, I’ll keep perfecting my “wet-lab” techniques in the kitchen and my “dry-lab” sketches by hand!"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Mujollari J, Estruch M, Khadgawat P, Choudhary S, Gustavsson T, Dagil R, Redlinger N, Løppke C, Vidal-Calvo EE, Nordmaj MA, Theander TG, Heidenreich O, Yen Nguyen, Qin S, Sørensen ALT, Grønbæk K, Porse BT, Kircher B, Mueller J, Agerbæk MØ, Salanti A, Theilgaard-Mönch K. The glycosaminoglycan oncofetal chondroitin sulfate is a novel target for antibody-drug conjugate therapy for AML (2026). Blood, 147(11).\nYen Nguyen, Ngoc BT, Truong VN-P, Kim HY, Meran KE, Lim Y, Cho SK. Nootkatone impairs glucose metabolism and suppresses stem cell properties in human breast cancer stem cells. Pharmaceutics, 14(1), 5 (2022).\nYen Nguyen, Hoa Thi-Thuy Ha, Tra Huong Nguyen, Long Nguyen. The roles of solute transporters for brain health and disease. Cellular and Molecular Life Sciences, 79, 20 (2022). Review article.\nLe TNU, Nguyen TQ, Kalailingam P, Yen Nguyen, Sukumar VK, Tan CKH, Tukijan F, Couty L, Hasan Z, Gaudio ID, Wenk MR, Cazenave-Gassiot A, Camerer E, Nguyen LN. Mfsd2b and Spns2 are essential for maintenance of blood vessels during development and in anaphylactic shock. Cell Reports, 40(5), 111208 (2022).\nLee H, Ngoc BT, Kim M, Yen Nguyen, Cho SK, Choi HK. Metabolic and lipidomic characterization of radioresistant MDA-MB-231 human breast cancer cells to investigate potential therapeutic targets. Journal of Pharmaceutical and Biomedical Analysis, 198, 114004 (2021).\nVi Nguyen-Phuong Truong, Yen Nguyen, SK Cho. Ampelopsin Suppresses Stem Cell Properties Accompanied by Attenuation of Oxidative Phosphorylation in Chemo- and Radio-resistant MDA-MB-231 Breast Cancer Cells. Pharmaceuticals, 14(8), 794 (2021).\nMeran KE, Moon JY, Yen Nguyen, SK Cho. 10-Gingerol Targets Lipid Rafts Associated PI3K/Akt Signaling in Radio-Resistant Triple Negative Breast Cancer Cells. Molecules, 25(14), 3164 (2020).\nNgoc BT, Yen Nguyen, Moon JY, Meran KE, Cho SK. Pentadecanoic Acid, an Odd-Chain Fatty Acid, Suppresses the Stemness of MCF-7/SC Human Breast Cancer Stem-Like Cells through JAK2/STAT3 Signaling. Nutrients, 12(6), 1663 (2020).\nYen Nguyen, Moon JY, Meran KE, Cho SK. Phenethyl Isothiocyanate Suppresses Stemness in the Chemo-and Radio-Resistant Triple-Negative Breast Cancer Cell Line MDA-MB-231/IR Via Downregulation of Metadherin. Cancers, 12(2), 268 (2020).\nYen Nguyen, Moon JY, Ryu J, Eum S, Cho SK. Methanol Extract of Aerial Parts of Pavetta indica L. Enhances the Cytotoxic Effect of Doxorubicin and Induces Radiation Sensitization in MDA-MB-231 Triple-Negative Breast Cancer Cells. Molecules, 24(12), 2273 (2019).\nNguyen NH, Le TV, Do HQ, Dang TM, Yen Nguyen, Vo NH, Truong NH. Human adipose-derived stem cells pre-treated with platelet-rich plasma and hepatocyte growth factor alleviate liver fibrosis in mice. Biomedical Research and Therapy, 5(5), 2332-2348 (2018)."
+  },
+  {
+    "objectID": "publications.html#peer-reviewed-articles",
+    "href": "publications.html#peer-reviewed-articles",
+    "title": "Publications",
+    "section": "",
+    "text": "Mujollari J, Estruch M, Khadgawat P, Choudhary S, Gustavsson T, Dagil R, Redlinger N, Løppke C, Vidal-Calvo EE, Nordmaj MA, Theander TG, Heidenreich O, Yen Nguyen, Qin S, Sørensen ALT, Grønbæk K, Porse BT, Kircher B, Mueller J, Agerbæk MØ, Salanti A, Theilgaard-Mönch K. The glycosaminoglycan oncofetal chondroitin sulfate is a novel target for antibody-drug conjugate therapy for AML (2026). Blood, 147(11).\nYen Nguyen, Ngoc BT, Truong VN-P, Kim HY, Meran KE, Lim Y, Cho SK. Nootkatone impairs glucose metabolism and suppresses stem cell properties in human breast cancer stem cells. Pharmaceutics, 14(1), 5 (2022).\nYen Nguyen, Hoa Thi-Thuy Ha, Tra Huong Nguyen, Long Nguyen. The roles of solute transporters for brain health and disease. Cellular and Molecular Life Sciences, 79, 20 (2022). Review article.\nLe TNU, Nguyen TQ, Kalailingam P, Yen Nguyen, Sukumar VK, Tan CKH, Tukijan F, Couty L, Hasan Z, Gaudio ID, Wenk MR, Cazenave-Gassiot A, Camerer E, Nguyen LN. Mfsd2b and Spns2 are essential for maintenance of blood vessels during development and in anaphylactic shock. Cell Reports, 40(5), 111208 (2022).\nLee H, Ngoc BT, Kim M, Yen Nguyen, Cho SK, Choi HK. Metabolic and lipidomic characterization of radioresistant MDA-MB-231 human breast cancer cells to investigate potential therapeutic targets. Journal of Pharmaceutical and Biomedical Analysis, 198, 114004 (2021).\nVi Nguyen-Phuong Truong, Yen Nguyen, SK Cho. Ampelopsin Suppresses Stem Cell Properties Accompanied by Attenuation of Oxidative Phosphorylation in Chemo- and Radio-resistant MDA-MB-231 Breast Cancer Cells. Pharmaceuticals, 14(8), 794 (2021).\nMeran KE, Moon JY, Yen Nguyen, SK Cho. 10-Gingerol Targets Lipid Rafts Associated PI3K/Akt Signaling in Radio-Resistant Triple Negative Breast Cancer Cells. Molecules, 25(14), 3164 (2020).\nNgoc BT, Yen Nguyen, Moon JY, Meran KE, Cho SK. Pentadecanoic Acid, an Odd-Chain Fatty Acid, Suppresses the Stemness of MCF-7/SC Human Breast Cancer Stem-Like Cells through JAK2/STAT3 Signaling. Nutrients, 12(6), 1663 (2020).\nYen Nguyen, Moon JY, Meran KE, Cho SK. Phenethyl Isothiocyanate Suppresses Stemness in the Chemo-and Radio-Resistant Triple-Negative Breast Cancer Cell Line MDA-MB-231/IR Via Downregulation of Metadherin. Cancers, 12(2), 268 (2020).\nYen Nguyen, Moon JY, Ryu J, Eum S, Cho SK. Methanol Extract of Aerial Parts of Pavetta indica L. Enhances the Cytotoxic Effect of Doxorubicin and Induces Radiation Sensitization in MDA-MB-231 Triple-Negative Breast Cancer Cells. Molecules, 24(12), 2273 (2019).\nNguyen NH, Le TV, Do HQ, Dang TM, Yen Nguyen, Vo NH, Truong NH. Human adipose-derived stem cells pre-treated with platelet-rich plasma and hepatocyte growth factor alleviate liver fibrosis in mice. Biomedical Research and Therapy, 5(5), 2332-2348 (2018)."
+  },
+  {
+    "objectID": "tutorials.html",
+    "href": "tutorials.html",
+    "title": "Tutorials",
+    "section": "",
+    "text": "Welcome to my tutorial series. These guides are designed to help researchers navigate the complexities of high-throughput data analysis.\n\nAvailable Topics\n\nFitting 4PL Models for Cell Survival\nLearn how to use non-linear regression to calculate IC50 values from raw screening data.\nCalculation and Visualization of Synergistic Scores\nA guide to evaluating drug combinations using Bliss, Loewe, HSA and ZIP models.\nSearching for Inhibitor Insights via Open Targets\nLearn how to leverage the Open Targets Platform to find chemical-target associations and clinical evidence."
+  }
+]
