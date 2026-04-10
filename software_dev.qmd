@@ -1,0 +1,51 @@
+---
+title: "Software Development"
+subtitle: "R Packages for High-Throughput Screening & Multi-Omics"
+toc: true
+---
+
+To enhance reproducibility, scalability, and automation in my research, I have developed a suite of R packages designed to bridge the gap between raw laboratory data and biological discovery.
+
+------------------------------------------------------------------------
+
+### **omics4drug**
+
+*An R toolkit for Mass Spectrometry-based Proteomics & Phosphoproteomics.*
+
+**omics4drug** facilitates the end-to-end analysis of high-dimensional phosphoproteomics and proteomics data. It provides a robust framework for quality control, normalization, and pathway enrichment, with a specialized focus on kinase activity inference and drug-target prediction.
+
+-   **Key Features:** Automated QC reports, Kinase-Substrate enrichment, and integration with drug-response databases.
+-   **Citation:** **Yen Nguyen**, Le-Huynh, T.-L. (2025).
+-   **Documentation:** [View Site <i class="fa-solid fa-up-right-from-square"></i>](https://yen-kim.github.io/omics4drug/)
+
+------------------------------------------------------------------------
+
+### **easyplate**
+
+*Streamlining Acoustic Liquid Handling Workflows.*
+
+Developed to solve the manual bottleneck in high-throughput drug screening, **easyplate** automates the mapping and preparation of source and destination plates for **Echo 550 and 525 Acoustic Dispensers**. It ensures error-free plate design for complex drug-combination screens.
+
+-   **Key Features:** Automatic pick-list generation, randomized plate mapping, and volume normalization.
+-   **Status:** **Yen Nguyen**, Le-Huynh, T.-L. (2026). *(In submission)*.
+
+------------------------------------------------------------------------
+
+### **cellviability**
+
+*Non-linear Regression & Synergy Analysis.*
+
+**cellviability** is a specialized tool for processing large-scale drug screening data. It automates 4-parameter log-logistic model fitting ($IC_{50}$ calculation) and provides high-quality visualizations for synergistic effects in multi-drug combination therapies.
+
+-   **Key Features:** Batch $IC_{50}$ processing, non-linear regression plotting, and synergy scoring (Loewe/Bliss/HSA/ZIP models).
+-   **Status:** **Yen Nguyen**, Le-Huynh, T.-L. (2026). *(In submission)*.
+
+------------------------------------------------------------------------
+
+### **Installation**
+
+Install packages
+
+```r
+devtools::install_github("yen-kim/omics4drug")
+```

@@ -1,0 +1,34 @@
+---
+title: "Yen Nguyen"
+image: IMG_4425.png 
+about:
+  template: trestles
+  image-width: 15em
+  image-shape: round 
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/yen-nguyen-7656b0148/
+    - icon: google
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=LJvEh3EAAAAJ&hl=en
+    - icon: mortarboard
+      text: ORCID
+      href: https://orcid.org/0000-0001-7111-031X
+    - icon: envelope
+      text: Email
+      href: mailto:bgj370@ku.dk
+    - icon: github
+      text: GitHub
+      href: https://github.com/yen-kim
+---
+
+::: column-page
+## Bio
+
+I am a Molecular Biologist and Bioinformatician with 9 years of research experience, specializing in the intersection of bench science and computational analysis. For the past three years, I have pivoted deeply into the "omics" landscape, leveraging R to decode complex signaling pathways.
+
+My expertise spans the multi-omics spectrum, including genomics, transcriptomics, proteomics, phosphoproteomics, lipidomics and metabolomics. I am particularly passionate about building reproducible pipelines for high-throughput drug screening and molecular data interpretation. On this site, you can explore my publications, my technical blog, and my journey in transforming high-dimensional biological data into therapeutic insights.
+
+When I’m not "in the zone" with a dataframe: I am usually found with a pencil in hand or a spatula in the kitchen. I have a secret ambition to bridge my two worlds: I’m currently manifesting a future where I can use R to render fine-art sketches instead of just heatmaps, or perhaps write a script to fully automate my cooking recipes. Until my stove accepts a `reprepro()` command, I’ll keep perfecting my "wet-lab" techniques in the kitchen and my "dry-lab" sketches by hand!
+:::

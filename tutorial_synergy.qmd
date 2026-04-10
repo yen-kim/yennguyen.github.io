@@ -1,0 +1,86 @@
+---
+title: "Calculation and Visualization of Synergistic Scores"
+subtitle: "Mathematical Frameworks for Drug Combination Analysis"
+author: "Yen Nguyen"
+categories: [R, Bioinformatics, Drug Discovery]
+toc: true
+---
+
+## 1. Brief Definitions
+
+In drug discovery, we evaluate drug interactions by comparing the observed response of a combination to the expected response if the drugs were simply "additive."
+
+-   **Synergy:** The combination effect is significantly greater than the predicted additive effect ($E_{obs} > E_{exp}$).
+-   **Antagonism:** The combination effect is significantly less than the predicted additive effect ($E_{obs} < E_{exp}$).
+-   **Additivity:** The drugs act independently; the effect is exactly as predicted ($E_{obs} \approx E_{exp}$).
+
+------------------------------------------------------------------------
+
+## 2. Mathematical Models and Equations
+
+Each model defines the "Expected Effect" ($E_{exp}$) differently based on biological assumptions.
+
+### Highest Single Agent (HSA)
+
+The HSA model assumes the expected effect is simply the maximum effect produced by either drug alone at the given concentration.
+
+$$E_{HSA} = \max(y_1, y_2)$$
+
+*Where* $y_1$ and $y_2$ are the inhibition levels of Drug 1 and Drug 2 as monotherapies.
+
+### Bliss Independence
+
+The Bliss model assumes that two drugs act on different, independent targets or pathways. It is based on the probability of independent events.
+
+$$E_{Bliss} = y_1 + y_2 - (y_1 \cdot y_2)$$
+
+### Loewe Additivity
+
+The Loewe model assumes both drugs act on the same target. It is defined by the Concentration Addition principle. A combination is additive if:
+
+$$\frac{d_1}{D_1} + \frac{d_2}{D_2} = 1$$
+
+*Where:* \* $d_1, d_2$: Dose of drugs in combination. \* $D_1, D_2$: Dose of drugs as monotherapy required to produce the same effect as the combination.
+
+### ZIP (Zero Interaction Potency)
+
+The ZIP model captures the change in the potency of the dose-response curves. It calculates the expected response by assuming that the two drugs do not potentiate each other.
+
+------------------------------------------------------------------------
+
+## 3. Implementation in R: SynergyFinder Plus
+
+The **SynergyFinder Plus** package is the most flexible tool for analyzing these models. It allows for the calculation of all four scores simultaneously to provide a consensus view.
+
+``` r
+
+library(SynergyFinder)
+
+# Calculate synergy scores using all four models
+
+res <- calculateSynergy(data, 
+                        method = c("ZIP", "Bliss", "Loewe", "HSA"), 
+                        is.log = TRUE)
+
+# Visualize the synergy landscape for Bliss
+
+plot2D(res, type = "synergy", method = "Bliss")
+```
+
+------------------------------------------------------------------------
+
+## 4. Interpretation of Results
+
+The Synergy Score represents the percentage of response beyond the expected additive effect.
+
+| **Synergy Score** | **Interpretation** | **Biological Implication** |
+|------------------------|------------------------|------------------------|
+| \> 10 | Synergistic | Potential for dosage reduction and increased efficacy. |
+| -10 to 10 | Additive | Drugs act independently, no special interaction. |
+| \< -10 | Antagonistic | Interference; the combination is less effective than monotherapy. |
+
+## 5. References
+
+Zheng, Shuyu, et al. "SynergyFinder plus: toward better interpretation and annotation of drug combination screening datasets." Genomics, Proteomics and Bioinformatics 20.3 (2022): 587-596. [Link to paper](https://www.sciencedirect.com/science/article/pii/S1672022922000080)
+
+Yadav, B., et al. (2015). Searching for Drug Synergy in Complex Dose–Response Landscapes Using an Interaction Potency Model. Computational and Structural Biotechnology Journal, 13, 504-513. [Link to paper](https://www.sciencedirect.com/science/article/pii/S2001037015000422)

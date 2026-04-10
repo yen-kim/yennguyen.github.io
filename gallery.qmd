@@ -1,0 +1,38 @@
+---
+title: "Data Visualization Gallery"
+subtitle: "Translating multi-omics data into biological insights"
+page-layout: full
+toc: true
+---
+
+## Molecular Signaling & Omics
+
+Below are selected examples of my work using R and various Bioconductor packages to visualize and interpret high-dimensional biological datasets.
+
+::: {layout-ncol="2"}
+### Kinase-Substrate Networks
+
+![**Chord Diagram:** Visualizing the functional connectivity between activated kinases (bottom) and their targeted substrates (top) using **omics4drug**. This network reveals central signaling hubs in resistant AML cells.](images/chord_diagram.png)
+
+### Differential Phosphoproteomics
+
+![**Volcano Plot:** Identification of significant differential phosphosites. The x-axis represents the log2 fold change, while the y-axis shows statistical significance (-log10 p-value). Highlighted points indicate potential therapeutic targets.](images/volcano_plot.png)
+
+### Targeted Expression Profiling
+
+![**Hierarchy Clustering Heatmap:** A detailed view of the top 100 most variable phosphosites across pre-clinical AML samples treated with different small-molecule inhibitors. This clustering reveals distinct molecular signatures that correlate with clinical treatment response.](images/heatmap.png)
+
+### Precision Dose-Response Modeling
+
+![**Single-Agent Potency:** $IC_{50}$ curves generated via the **cellviability** package. Using four-parameter log-logistic regression to quantify drug sensitivity across different cell lines.](images/drug_screen_single_treatment.png)
+
+### Combinatorial Drug Dynamics
+
+![**Multi-Drug Regression:** Comparative non-linear regression curves for combination therapies. This visualization tracks how the addition of a secondary inhibitor shifts the dose-response profile.](images/drug_screen_multiple_treatment.png)
+
+### Synergy Landscape Modeling
+
+![**HSA Scores:** Heatmap visualization of drug interaction landscapes. Calculated using **cellviability**, this plot identifies specific concentration ratios where drugs act synergistically rather than additively.](images/drug_screening_synergistic.png)
+:::
+
+------------------------------------------------------------------------

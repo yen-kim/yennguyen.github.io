@@ -1,0 +1,149 @@
+---
+title: "Research Projects"
+toc: true
+---
+
+My research journey over the past 9 years has been defined by bridging the gap between bench-side molecular biology and computational data science. Below are the six core areas of my work.
+
+::: panel-tabset
+## 1. Personalized Medicine for AML
+
+### **The Challenge**
+
+Addressing the lack of standardized, qualified pipelines for using proteomics and phosphoproteomics to guide clinical treatment decisions in AML patients following induction therapy.
+
+### **The "Bench-to-Software" Pipeline**
+
+I developed a comprehensive workflow to identify patient-specific therapeutic vulnerabilities:
+
+1.  **Isolation:** Extraction of *in vivo* peptides and phosphopeptides from post-induction therapy samples.
+2.  **Kinase Profiling:** Utilizing our in-house [**omics4drug**](https://yen-kim.github.io/omics4drug/) R package to reveal activated kinases and select small-molecule inhibitors against these kinase candidates.
+3.  **Automation:** Execution of high-throughput drug screening in 384-well plates using **Echo 550 and 525 Acoustic Dispenser** and **MultiFlo FX**.
+4.  **Plate Preparation:** Streamlining the destination plate setup using my R package \[**easyplate**\] (in submission).
+5.  **Combination Analysis:** Data processing to identify synergistic drug combinations using our \[**cellviability**\] R package (in submission).
+
+### **Highlights**
+
+**Publications:**
+
+-   *Manuscript under Review* (1st Authorship): Systematic phosphoproteomic-guided therapy for AML.
+-   *Manuscript in Preparation* (1st and Co-corresponding Authorship): Integrated multi-omics and robotic screening platform for personalized oncology.
+
+### **Skills & Stack**
+
+-   **Software Development:** R Package Development (S3/S4 classes), `easyplate`, `cellviability`, `omics4drug`.
+-   **High-Throughput Screening:** Robotic liquid handling (Acoustic dispensers), 384-well plate assay design.
+-   **Bioinformatics:** Phosphoproteomics and Proteomics-guided kinase activity inference, Drug synergy modeling, automation.
+
+------------------------------------------------------------------------
+
+## 2. Drug Resistance & Crosstalk
+
+### **The Challenge**
+
+Elucidating the molecular drivers of synergy between DNA-PK inhibitors and chemotherapy to overcome drug resistance in Acute Myeloid Leukemia (AML).
+
+### **Highlights**
+
+-   **Approach:** Elucidated the molecular drivers of DNA-PK inhibitor and chemotherapy synergy using a dual Proteomics and Phosphoproteomics approach in an *ex vivo* AML mouse model, identifying key pathways for overcoming drug resistance.
+-   **Publication:** *Manuscript in Preparation*: Molecular drivers of DNA-PK inhibitors and chemotherapy synergy in AML.
+-   **My Role:** Lead for MS-proteomics and phosphoproteomics analysis, generation of AML mouse models, Western blot validation, and data analysis/visualization of all signaling crosstalk data.
+
+### **Skills & Stack**
+
+-   **Computational:** Global Proteomics & Phosphoproteomics integration, Pathway crosstalk analysis, High-dimensional data visualization.
+-   **Wet Lab:** *In vivo* AML disease modeling, Western Blot (validation), MS sample preparation.
+
+------------------------------------------------------------------------
+
+## 3. Targeted Therapies (ADC)
+
+### **The Challenge**
+
+Developing precision medicine for AML by identifying signatures that are absent in healthy tissues but highly expressed in cancer.
+
+### **Highlights**
+
+#### **Project 1:** Validation of Glycosaminoglycan oncofetal chondroitin sulfate (OfCS) as a target for Antibody-Drug Conjugates (ADCs).
+
+-   **Publication:** *Blood* (2026).
+-   **My Role:** Generated AML mouse model for testing OfCS and performed *in vivo* efficacy studies.
+
+#### **Project 2:** Development of Antibody-Drug Conjugates ILXRX for the treatment of Acute Myeloid Leukemia (AML).
+
+-   **Publication:** *In preparation* (2026).
+-   **My Role:** Lead researcher for computational validation of surface targets and integration of multi-omics treatment response data.
+
+### **Skills & Stack**
+
+-   **Computational:** Multi-omics data integration, R (Tidyverse), Clinical data visualization.
+-   **Wet Lab:** Antibody-Drug Conjugate (ADC) efficacy testing *in vitro* and *in vivo*, mouse model development.
+
+------------------------------------------------------------------------
+
+## 4. Systems Biology & Multi-Omics
+
+### **The Challenge**
+
+Mapping the complex signaling networks that drive drug resistance and vascular maintenance using large-scale molecular datasets.
+
+### **Highlights**
+
+-   **Focus:** Solute transporters (Mfsd2b/Spns2) and lipidomic characterization of radioresistant cells.
+-   **Publications:** *Cell Reports* (2022), *CMLS* (2022).
+-   **My Role:** Bioinformatics pipeline development for differential expression and pathway enrichment, and generation of a conditional double-knockout ($Mfsd2b^{f/f}; Spns2^{f/f}; Mx1Cre$) mouse model.
+
+### **Skills & Stack**
+
+-   **Computational:** Mass-spectrometry data processing.
+
+-   **Wet Lab:** Lipidomic sample preparation, CRISPR-based gene maintenance studies, generation of a conditional double-knockout mouse model.
+
+## 5. Cancer Stem Cells & Metabolism
+
+### **The Challenge**
+
+Understanding how metabolic reprogramming (specifically Glycolysis and OXPHOS) and oncogenic signaling pathways (JAK2/STAT3, MTDH, apoptosis, metastasis) allows the chemo- and radio-resistant Triple Negative Breast Cancer cells and Breast Cancer Stem Cells to survive.
+
+### **Highlights**
+
+-   **Key Compounds Investigated:** Nootkatone, Ampelopsin, Pentadecanoic acid, 10-Gingerol, *Pavetta indica* L. extract, and Phenethyl Isothiocyanate.
+-   **Publications:** *Pharmaceutics* (2022), *JPBA* (2021), *Pharmaceuticals* (2021), *Cancers* (2020), *Nutrients* (2020), *Molecules* (2020/2019).
+-   **My Role:** Lead researcher for dose-response modeling ($IC_{50}$) and metabolic assay execution.
+
+### **Skills & Stack**
+
+-   **Computational:** Transcriptomics, Lipidomics, Metabolomics, `clusterProfiler` (GO/KEGG), `drc` package for Four-Parameter Log-Logistic modeling.
+-   **Wet Lab:** Flow Cytometry, Seahorse XF Metabolic profiling, Radioresistance assays, Western Blot, Real-Time PCR, Aldefluor Assay, Mammosphere Formation, Cell Cycle, siRNA Knockdown, ROS/GSH Analysis, Sample Prep for Multi-omics.
+
+------------------------------------------------------------------------
+
+## 6. ADSCs & Liver Cirrhosis
+
+### **The Challenge**
+
+Enhancing the therapeutic efficacy of Adipose-derived Stem Cells (ADSCs) for liver regeneration by optimizing their pre-treatment environment and characterizing differentiation potential.
+
+### **Highlights**
+
+-   **Focus:** Evaluating the synergy between Platelet-Rich Plasma (PRP) and Hepatocyte Growth Factor (HGF) in alleviating liver fibrosis.
+-   **Publication:** *Biomedical Research and Therapy* (2018).
+-   **My Role:** Investigation of stem cell isolation and culture, differentiation, and therapeutic potential in fibrosis mouse models; performing histological analysis of liver tissue.
+
+### **Skills & Stack**
+
+-   **Wet Lab:** Adipose-derived stem cell (ADSC) isolation and culture, PRP preparation, HGF stimulation assays, Histological analysis of liver tissue (H&E, Sirius Red), Development of liver fibrosis mouse models, stem cell transplantation.
+:::
+
+------------------------------------------------------------------------
+
+## Technical Skill Summary
+
+::: column-page
+| Category | Skills & Expertises | Tools & Frameworks |
+|:-----------------------|:-----------------------|:-----------------------|
+| **Software Dev** | R Package Development (S3/S4), Automation | **easyplate**, **cellviability**, **omics4drug** |
+| **HTS** | Robotic Liquid Handling, 384-well Design | **Echo 550 and 525 Acoustic Dispenser**, **MultiFlo FX** |
+| **Omics Analysis** | Phospho-proteomics, Proteomics, Lipidomics, Transcriptomics, Metabolomics | `limma`, `clusterProfiler`, `Tidyverse`, `drc`, `PhosR`, `ggplot2`, `ggprism`, `pubr`, `purrr` |
+| **Wet Lab** | Mouse Models, ADC, Flow Cytometry, CRISPR/Cas 9 | Mx1Cre Knockouts, Seahorse XF, cell culture, Western Blot |
+:::

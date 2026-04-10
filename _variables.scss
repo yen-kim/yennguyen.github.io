@@ -1,0 +1,19 @@
+/*-- scss:defaults --*/ // 1. Core Color Overrides \$theme: "sandstone" !default;
+
+// Define your custom Cyan \$my-cyan: #00ffff;
+
+// Force the Primary and Navbar colors to be Cyan \$primary: $my-cyan !default;$navbar-bg: $my-cyan !default;$navbar-fg: #333 !default; // Dark text looks better on bright cyan
+
+// 2. Sandstone Base Colors $white:    #fff !default;$gray-100: #f8f9fa !default; $gray-200: #f8f5f0 !default;$gray-300: #dfd7ca !default; $gray-400: #ced4da !default;$gray-500: #98978b !default; $gray-600: #8e8c84 !default;$gray-700: #495057 !default; $gray-800: #3e3f3a !default;$gray-900: #212529 !default; $b-text:   #111 !default;$black: #000 !default;
+
+$blue:     #325d88 !default;$green: #93c54b !default; $orange:   #f47c3c !default;$red: #d9534f !default;
+
+// 3. Typography Defaults $font-family-sans-serif: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif !default;$headings-font-weight: 400 !default;
+
+/*-- scss:rules --*/
+
+// FIX: Force headings to respect your casing (Bio instead of BIO) h1, h2, h3, h4, .navbar-brand, .nav-link { text-transform: none !important; }
+
+// Optional: Make the navigation links a bit darker for readability on Cyan .navbar-light .navbar-nav .nav-link { color: rgba(0, 0, 0, 0.7); }
+
+.navbar-light .navbar-nav .nav-link:hover { color: rgba(0, 0, 0, 0.9); }

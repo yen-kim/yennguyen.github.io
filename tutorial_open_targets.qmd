@@ -1,0 +1,39 @@
+---
+title: "Searching for Inhibitor Insights via Open Targets"
+subtitle: "Using bioinformatics platforms for target-centric drug discovery"
+author: "Yen Nguyen"
+toc: true
+---
+
+## 1. Introduction to Open Targets
+
+The [Open Targets Platform](https://platform.opentargets.org/) is a comprehensive resource that integrates genetics, omics, and chemical data to help researchers identify and prioritize drug targets. For anyone working with small molecule inhibitors, it is an essential tool for understanding a drug's mechanism of action (MoA), target affinity, and clinical trial status.
+
+## 2. Step-by-Step Approach to Searching Inhibitors
+
+### A. Target Identification
+
+If you have a candidate gene (e.g., *FLT3* or *PRKDC*), search by the gene symbol to view: \* **Target Profile:** Basic biology and expression levels across tissues. \* **Genetic Associations:** Evidence linking the target to specific diseases (like AML).
+
+### B. Compound Profiling
+
+Search for a specific inhibitor (e.g., *Gilteritinib* or *Nootkatone*) to identify: \* **Known Targets:** Direct protein targets and off-target effects. \* **Clinical Precedence:** Information on whether the drug is in Phase I, II, or III trials, or if it is FDA-approved. \* **Pharmacokinetics:** Data on the drug's ADME (Absorption, Distribution, Metabolism, and Excretion) properties.
+
+### C. Drug-Target Evidence
+
+Open Targets provides an **Association Score** that aggregates evidence from: \* **Literature:** Text mining of PubMed. \* **Pathways:** Databases like Reactome and Signor. \* **Animal Models:** Phenotypes observed in knockout or transgenic studies.
+
+## 3. Data Integration in Drug Discovery
+
+When using inhibitors in high-throughput screening, it is critical to integrate Open Targets data with your own experimental results to: 1. **Validate Hits:** Ensure that your most potent compounds have a known biological rationale. 2. **Predict Toxicity:** Identify if a target is highly expressed in healthy tissues (e.g., heart or liver), which may indicate potential side effects. 3. **Repurposing:** Discover if an inhibitor used for one disease might be effective for another based on shared genetic pathways.
+
+------------------------------------------------------------------------
+
+## 4. References & Further Learning
+
+This tutorial is informed by the methodologies provided by the EMBL-EBI training resources:
+
+-   **EBI Training:** [Methods and resources for omics studies: Data integration in drug discovery](https://www.ebi.ac.uk/training/online/courses/methods-and-resources-for-omics-studies/data-integration-drug-discovery/)
+-   **Open Targets Documentation:** [Platform Documentation and API guide](https://platform-docs.opentargets.org/getting-started)
+
+------------------------------------------------------------------------

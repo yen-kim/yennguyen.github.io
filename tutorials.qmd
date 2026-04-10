@@ -1,0 +1,19 @@
+---
+title: "Tutorials"
+subtitle: "Step-by-step guides for computational biology and drug screening"
+---
+
+Welcome to my tutorial series. These guides are designed to help researchers navigate the complexities of high-throughput data analysis.
+
+### Available Topics
+
+-   [**Fitting 4PL Models for Cell Survival**](tutorial_4pl.qmd)\
+    *Learn how to use non-linear regression to calculate IC50 values from raw screening data.*
+
+-   [**Calculation and Visualization of Synergistic Scores**](tutorial_synergy.qmd)\
+    *A guide to evaluating drug combinations using Bliss, Loewe, HSA and ZIP models.*
+
+-   [**Searching for Inhibitor Insights via Open Targets**](tutorial_open_targets.qmd)\
+    *Learn how to leverage the Open Targets Platform to find chemical-target associations and clinical evidence.*
+
+------------------------------------------------------------------------

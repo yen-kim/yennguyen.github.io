@@ -1,0 +1,30 @@
+---
+title: "Publications"
+toc: true
+---
+
+## Peer-Reviewed Articles
+
+-   Mujollari J, Estruch M, Khadgawat P, Choudhary S, Gustavsson T, Dagil R, Redlinger N, Løppke C, Vidal-Calvo EE, Nordmaj MA, Theander TG, Heidenreich O, **Yen Nguyen**, Qin S, Sørensen ALT, Grønbæk K, Porse BT, Kircher B, Mueller J, Agerbæk MØ, Salanti A, Theilgaard-Mönch K. The glycosaminoglycan oncofetal chondroitin sulfate is a novel target for antibody-drug conjugate therapy for AML (2026). [**Blood**, 147(11)](https://doi.org/10.1182/blood.2024028147).
+
+-   **Yen Nguyen**, Ngoc BT, Truong VN-P, Kim HY, Meran KE, Lim Y, Cho SK. Nootkatone impairs glucose metabolism and suppresses stem cell properties in human breast cancer stem cells. [**Pharmaceutics**, 14(1), 5 (2022)](https://doi.org/10.3390/pharmaceutics14050906).
+
+-   **Yen Nguyen**, Hoa Thi-Thuy Ha, Tra Huong Nguyen, Long Nguyen. The roles of solute transporters for brain health and disease. [**Cellular and Molecular Life Sciences**, 79, 20 (2022)](https://doi.org/10.1007/s00018-021-04074-4). *Review article*.
+
+-   Le TNU, Nguyen TQ, Kalailingam P, **Yen Nguyen**, Sukumar VK, Tan CKH, Tukijan F, Couty L, Hasan Z, Gaudio ID, Wenk MR, Cazenave-Gassiot A, Camerer E, Nguyen LN. Mfsd2b and Spns2 are essential for maintenance of blood vessels during development and in anaphylactic shock. [**Cell Reports**, 40(5), 111208 (2022)](https://doi.org/10.1016/j.celrep.2022.111208).
+
+-   Lee H, Ngoc BT, Kim M, **Yen Nguyen**, Cho SK, Choi HK. Metabolic and lipidomic characterization of radioresistant MDA-MB-231 human breast cancer cells to investigate potential therapeutic targets. [**Journal of Pharmaceutical and Biomedical Analysis**, 198, 114004 (2021)](https://doi.org/10.1016/j.jpba.2021.114449).
+
+-   Vi Nguyen-Phuong Truong, **Yen Nguyen**, SK Cho. Ampelopsin Suppresses Stem Cell Properties Accompanied by Attenuation of Oxidative Phosphorylation in Chemo- and Radio-resistant MDA-MB-231 Breast Cancer Cells. [**Pharmaceuticals**, 14(8), 794 (2021)](https://doi.org/10.3390/ph14080794).
+
+-   Meran KE, Moon JY, **Yen Nguyen**, SK Cho. 10-Gingerol Targets Lipid Rafts Associated PI3K/Akt Signaling in Radio-Resistant Triple Negative Breast Cancer Cells. [**Molecules**, 25(14), 3164 (2020)](https://doi.org/10.3390/molecules25143164).
+
+-   Ngoc BT, **Yen Nguyen**, Moon JY, Meran KE, Cho SK. Pentadecanoic Acid, an Odd-Chain Fatty Acid, Suppresses the Stemness of MCF-7/SC Human Breast Cancer Stem-Like Cells through JAK2/STAT3 Signaling. [**Nutrients**, 12(6), 1663 (2020)](https://doi.org/10.3390/nu12061663).
+
+-   **Yen Nguyen**, Moon JY, Meran KE, Cho SK. Phenethyl Isothiocyanate Suppresses Stemness in the Chemo-and Radio-Resistant Triple-Negative Breast Cancer Cell Line MDA-MB-231/IR Via Downregulation of Metadherin. [**Cancers**, 12(2), 268 (2020)](https://doi.org/10.3390/cancers12020268).
+
+-   **Yen Nguyen**, Moon JY, Ryu J, Eum S, Cho SK. Methanol Extract of Aerial Parts of Pavetta indica L. Enhances the Cytotoxic Effect of Doxorubicin and Induces Radiation Sensitization in MDA-MB-231 Triple-Negative Breast Cancer Cells. [**Molecules**, 24(12), 2273 (2019)](https://doi.org/10.3390/molecules24122273).
+
+-   Nguyen NH, Le TV, Do HQ, Dang TM, **Yen Nguyen**, Vo NH, Truong NH. Human adipose-derived stem cells pre-treated with platelet-rich plasma and hepatocyte growth factor alleviate liver fibrosis in mice. [**Biomedical Research and Therapy**, 5(5), 2332-2348 (2018)](https://doi.org/10.15419/bmrat.v5i5.446).
+
+------------------------------------------------------------------------

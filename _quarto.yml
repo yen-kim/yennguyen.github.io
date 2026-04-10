@@ -1,0 +1,32 @@
+project:
+  type: website
+
+website:
+  title: "Yen Nguyen"
+  navbar:
+    background: primary # Dark bar
+    search: true
+    right:
+      - text: "HOME"
+        href: index.qmd
+      - text: "PUBLICATIONS"
+        href: publications.qmd
+      - text: "PROJECTS"
+        href: projects.qmd
+      - text: "SOFTWARE DEV"
+        href: software_dev.qmd
+      - text: "TUTORIALS"
+        href: tutorials.qmd
+      - text: "GALLERY"
+        href: gallery.qmd
+
+format:
+  html:
+    theme: 
+      light: [sandstone, _variables.scss]
+      dark: cyborg
+    css: styles.css
+    toc: false
+
+editor: visual
+
